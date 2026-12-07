@@ -25,6 +25,9 @@ A nice flat icon theme, depends on moka-icon-theme.
 %set_build_flags
 %make_build -f fedora/Makefile build
 
+%check
+make -f fedora/Makefile check
+
 %install
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 # single-binary compiled package: own everything the build installed
@@ -35,5 +38,5 @@ A nice flat icon theme, depends on moka-icon-theme.
 %files -f arc-icon-theme.files
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 20251012-1
+* Mon Dec 07 2026 Joseph Moon <joemoonmeta@meta.com> - 20251012-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
